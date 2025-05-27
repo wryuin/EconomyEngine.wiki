@@ -1,0 +1,1 @@
+Check [Main page](https://github.com/wryuin/EconomyEngine/wiki/Main%E2%80%90page) for wiki
