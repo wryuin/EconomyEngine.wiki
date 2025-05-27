@@ -10,7 +10,6 @@ Welcome to the official EconomyEngine wiki! This comprehensive guide will help y
 - [PlaceholderAPI Integration](#placeholderapi-integration)
 - [Advanced Features](#advanced-features)
 - [Troubleshooting](#troubleshooting)
-- [API for Developers](#api-for-developers)
 
 ## Getting Started
 
